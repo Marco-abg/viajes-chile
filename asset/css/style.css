@@ -18,16 +18,36 @@ body {
     height: 180px;
     object-fit: cover;
 }
+#destacados {
+  background-color: #000; 
+  padding: 40px 20px;
+  border-radius: 8px; 
+}
+
+#destacados h2 {
+  color: #fff;
+}
+
+
+#destacados .card {
+  background-color: #212529; 
+  color: #fff;
+  border: none;
+}
+
+#destacados .card-text {
+  color: #ddd;
+}
 
 #contacto {
-  background-color: #000; /* negro */
+  background-color: #000; 
   padding: 40px;
-  border-radius: 8px; /* opcional, solo para que se vea más elegante */
+  border-radius: 8px; 
 }
 
 #contacto h2,
 #contacto label {
-  color: #fff; /* texto blanco para que se lea bien */
+  color: #fff; 
 }
 
 
